@@ -17,4 +17,5 @@
     <Project Path="../Presentation/ArtMarketplace.WebHost/ArtMarketplace.WebHost.csproj" Id="7b44d5fa-43b5-423d-89a2-26470e8fedc6" />
   </Folder>
   <Folder Name="/Solution Items/" />
+  <Project Path="Marketplace.Domain.Tests/Marketplace.Domain.Tests.csproj" Id="36398b57-ac80-4530-a906-e6ea6d3ac7fe" />
 </Solution>
