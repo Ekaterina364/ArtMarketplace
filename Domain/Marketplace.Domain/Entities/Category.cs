@@ -4,12 +4,21 @@ using Marketplace.ValueObjects;
 
 namespace Marketplace.Domain.Entities;
 
-public class Category(Guid id, CategoryName name, CategoryDescription? description) : Entity<Guid>(id)
+public class Category : Entity<Guid>
 {
-    public CategoryName Name { get; private set; } = name ?? throw new ArgumentNullValueException(nameof(name));
-    public CategoryDescription? Description { get; private set; } = description;
+    public Category(Guid id, CategoryName name, CategoryDescription? description) : base(id)
+    {
+        Name = name ?? throw new ArgumentNullValueException(nameof(name));
+        Description = description;
+    }
 
-    protected Category() : this(Guid.Empty, null!, null) { }
+    protected Category() : base(Guid.Empty)
+    {
+        Name = null!;
+    }
+
+    public CategoryName Name { get; private set; }
+    public CategoryDescription? Description { get; private set; }
 
     public bool UpdateName(CategoryName newName)
     {
@@ -17,6 +26,7 @@ public class Category(Guid id, CategoryName name, CategoryDescription? descripti
         Name = newName ?? throw new ArgumentNullValueException(nameof(newName));
         return true;
     }
+
     public bool UpdateDescription(CategoryDescription? newDescription)
     {
         if (Description == newDescription) return false;

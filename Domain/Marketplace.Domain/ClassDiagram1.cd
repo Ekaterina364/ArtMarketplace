@@ -1,0 +1,283 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Marketplace.Domain.Base.Entity&lt;TId&gt;" Collapsed="true">
+    <Position X="8.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Base\Entity.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Marketplace.Domain.Entities.Artist" Collapsed="true">
+    <Position X="5" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IAAAAAAAACBIAAAAASAAAAgAAAAAAAAAEIAAAAAAAAQ=</HashCode>
+      <FileName>Entities\Artist.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Marketplace.Domain.Entities.Buyer" Collapsed="true">
+    <Position X="9.5" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAICACAAAAAAAQAAAAAAAAAAIAAAEAAAAAAAAAA=</HashCode>
+      <FileName>Entities\Buyer.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Marketplace.Domain.Entities.Category" Collapsed="true">
+    <Position X="11.75" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAgAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAQ=</HashCode>
+      <FileName>Entities\Category.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Marketplace.Domain.Entities.Download" Collapsed="true">
+    <Position X="14" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Entities\Downloads.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Marketplace.Domain.Entities.Product">
+    <Position X="2.75" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACAAEQAEAwAgAEABgGACBAAAAIAAAAAAAAAAABAACAA=</HashCode>
+      <FileName>Entities\Product.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Marketplace.Domain.Entities.Purchase" Collapsed="true">
+    <Position X="7.25" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQACAAAE4AAAgAAAAABQAAAAAAAAAAAAAAEAAAAAAAA=</HashCode>
+      <FileName>Entities\Purchase.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Marketplace.Domain.Exceptions.AnotherArtistDeleteProductException" Collapsed="true">
+    <Position X="16.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Exceptions\AnotherArtistDeleteProductException.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Marketplace.Domain.Exceptions.AnotherArtistEditProductException" Collapsed="true">
+    <Position X="18.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Exceptions\AnotherArtistEditProductException.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Marketplace.Domain.Exceptions.AnotherArtistPublishProductException" Collapsed="true">
+    <Position X="20" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Exceptions\AnotherArtistPublishProductException.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Marketplace.Domain.Exceptions.ArgumentNullValueException" Collapsed="true">
+    <Position X="16.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Exceptions\ArgumentNullValueException.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Marketplace.Domain.Exceptions.ArtistAlreadyExistsException" Collapsed="true">
+    <Position X="18.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Exceptions\ArtistAlreadyExistsException.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Marketplace.Domain.Exceptions.DownloadNotAllowedException" Collapsed="true">
+    <Position X="20" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Exceptions\DownloadNotAllowedException.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Marketplace.Domain.Exceptions.ProductNotAvailableException" Collapsed="true">
+    <Position X="16.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Exceptions\ProductNotAvailableException.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Marketplace.Domain.Exceptions.ProductNotBelongArtistException" Collapsed="true">
+    <Position X="18.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Exceptions\ProductNotBelongArtistException.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Marketplace.Domain.Exceptions.ProductNotReadyForPublishException" Collapsed="true">
+    <Position X="20" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Exceptions\ProductNotReadyForPublishException.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Marketplace.ValueObjects.Base.ValueObject&lt;T&gt;" Collapsed="true">
+    <Position X="11.75" Y="6.75" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="Marketplace.ValueObjects.Exceptions.ArgumentLongValueException" Collapsed="true">
+    <Position X="22.25" Y="6.75" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="Marketplace.ValueObjects.Exceptions.ArgumentNullOrWhiteSpaceException" Collapsed="true">
+    <Position X="24" Y="6.75" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="Marketplace.ValueObjects.Exceptions.ArgumentShortValueException" Collapsed="true">
+    <Position X="25.75" Y="6.75" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="Marketplace.ValueObjects.Exceptions.InvalidEmailFormatException" Collapsed="true">
+    <Position X="27.5" Y="7.75" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="Marketplace.ValueObjects.Exceptions.NegativePriceException" Collapsed="true">
+    <Position X="22.25" Y="8.75" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="Marketplace.ValueObjects.Exceptions.ValidatorNullException" Collapsed="true">
+    <Position X="24" Y="9.75" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="Marketplace.ValueObjects.Validators.CategoryDescriptionValidator" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="27.5" Y="6.75" Width="1.5" />
+    <TypeIdentifier />
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Marketplace.ValueObjects.Validators.CategoryNameValidator" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="22.25" Y="7.75" Width="1.5" />
+    <TypeIdentifier />
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Marketplace.ValueObjects.Validators.EmailValidator" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="24" Y="7.75" Width="1.5" />
+    <TypeIdentifier />
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Marketplace.ValueObjects.Validators.FileUrlValidator" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="25.75" Y="7.75" Width="1.5" />
+    <TypeIdentifier />
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Marketplace.ValueObjects.Validators.PriceValidator" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="24" Y="8.75" Width="1.5" />
+    <TypeIdentifier />
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Marketplace.ValueObjects.Validators.ProductDescriptionValidator" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="25.75" Y="8.75" Width="1.5" />
+    <TypeIdentifier />
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Marketplace.ValueObjects.Validators.ProductTitleValidator" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="27.5" Y="8.75" Width="1.5" />
+    <TypeIdentifier />
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Marketplace.ValueObjects.Validators.UsernameValidator" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="22.25" Y="9.75" Width="1.5" />
+    <TypeIdentifier />
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Marketplace.ValueObjects.CategoryDescription" Collapsed="true">
+    <Position X="6.25" Y="8" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="Marketplace.ValueObjects.CategoryName" Collapsed="true">
+    <Position X="10.75" Y="8" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="Marketplace.ValueObjects.Email" Collapsed="true">
+    <Position X="15.25" Y="8" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="Marketplace.ValueObjects.FileUrl" Collapsed="true">
+    <Position X="19.75" Y="8" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="Marketplace.ValueObjects.Price" Collapsed="true">
+    <Position X="4" Y="8" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="Marketplace.ValueObjects.ProductDescription" Collapsed="true">
+    <Position X="8.5" Y="8" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="Marketplace.ValueObjects.ProductTitle" Collapsed="true">
+    <Position X="13" Y="8" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Class Name="Marketplace.ValueObjects.Username" Collapsed="true">
+    <Position X="17.5" Y="8" Width="1.5" />
+    <TypeIdentifier />
+  </Class>
+  <Interface Name="Marketplace.Domain.Interfaces.Repositories.Base.IRepository&lt;TEntity, TId&gt;" Collapsed="true">
+    <Position X="8.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEAAAAAAAAAAAAAAAAAAAEAAAAAAAgAAAAAAAAAIIA=</HashCode>
+      <FileName>Repositories\Abstractions\Base\IRepository.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="Marketplace.Domain.Interfaces.Repositories.IArtistRepository" Collapsed="true">
+    <Position X="11.75" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Repositories\Abstractions\IArtistRepository.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="Marketplace.Domain.Interfaces.Repositories.IBuyerRepository" Collapsed="true">
+    <Position X="2.75" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Repositories\Abstractions\IBuyerRepository.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="Marketplace.Domain.Interfaces.Repositories.ICategoryRepository" Collapsed="true">
+    <Position X="5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAA=</HashCode>
+      <FileName>Repositories\Abstractions\ICategoryRepository.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="Marketplace.Domain.Interfaces.Repositories.IDownloadRepository" Collapsed="true">
+    <Position X="7.25" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>Repositories\Abstractions\IDownloadRepository.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="Marketplace.Domain.Interfaces.Repositories.IProductRepository" Collapsed="true">
+    <Position X="9.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAABAAAAAAAAAAEAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Repositories\Abstractions\IProductRepository.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="Marketplace.Domain.Interfaces.Repositories.IPurchaseRepository" Collapsed="true">
+    <Position X="14" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAgAAAAAAAAAAgAAAAAAAAABAAAAAA=</HashCode>
+      <FileName>Repositories\Abstractions\IPurchaseRepository.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="Marketplace.ValueObjects.Base.IValidator&lt;T&gt;" Collapsed="true">
+    <Position X="22.25" Y="11" Width="1.5" />
+    <TypeIdentifier />
+  </Interface>
+  <Enum Name="Marketplace.Domain.Enums.ProductStatus" Collapsed="true">
+    <Position X="16.5" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAEIAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Enums\ProductStatus.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="Marketplace.Domain.Enums.PurchaseStatus" Collapsed="true">
+    <Position X="18.25" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAgAAAAgAAAAAAAAAAAAAAAAAAAIAAAAAA=</HashCode>
+      <FileName>Enums\PurchaseStatus.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="17.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Domain\Marketplace.Domain\Marketplace.Domain.csproj" />
+    <ProjectReference Include="..\..\Domain\Marketplace.ValueObjects\Marketplace.ValueObjects.csproj" />
+    <ProjectReference Include="..\Marketplace.Application.Models\Marketplace.Application.Models.csproj" />
+  </ItemGroup>
+
+</Project>

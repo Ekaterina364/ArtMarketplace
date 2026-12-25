@@ -7,6 +7,9 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="FluentValidation" Version="12.2.0" />
+    <PackageReference Include="FluentValidation.AspNetCore" Version="11.3.1" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.2.0" />
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.8" />
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.8" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.8">
@@ -17,6 +20,8 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\..\Application\Marketplace.Application.Models\Marketplace.Application.Models.csproj" />
+    <ProjectReference Include="..\..\Application\Marketplace.Application.Services\Marketplace.Application.Services.csproj" />
     <ProjectReference Include="..\..\Domain\Marketplace.Domain\Marketplace.Domain.csproj" />
     <ProjectReference Include="..\..\Infrastructure\ArtMarketplace.Infrastructure.EntityFramework\ArtMarketplace.Infrastructure.EntityFramework.csproj" />
   </ItemGroup>

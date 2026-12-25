@@ -22,7 +22,7 @@ public class Artist(Guid id, Username username, Email email) : Entity<Guid>(id)
         return true;
     }
 
- 
+
     public Product CreateProduct(Category category, ProductTitle title, ProductDescription? description)
     {
         var product = new Product(this, category, title, description);

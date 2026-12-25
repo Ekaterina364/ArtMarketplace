@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Domain\Marketplace.Domain\Marketplace.Domain.csproj" />
+    <ProjectReference Include="..\..\Domain\Marketplace.ValueObjects\Marketplace.ValueObjects.csproj" />
+  </ItemGroup>
+
+</Project>

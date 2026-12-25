@@ -8,6 +8,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Marketplace.ValueObjects\Marketplace.ValueObjects.csproj" />
+	<InternalsVisibleTo Include="Marketplace.Application.Services" />
   </ItemGroup>
 
 </Project>

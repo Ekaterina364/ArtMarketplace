@@ -1,4 +1,8 @@
 <Solution>
+  <Folder Name="/Application/">
+    <Project Path="../Application/Marketplace.Application.Models/Marketplace.Application.Models.csproj" Id="2ebdc2ac-23ce-4690-ac7d-48c1a110943f" />
+    <Project Path="../Application/Marketplace.Application.Services/Marketplace.Application.Services.csproj" Id="a363e7bc-a851-4934-9a2e-628560d43337" />
+  </Folder>
   <Folder Name="/Domain/">
     <Project Path="../Domain/Marketplace.Domain/Marketplace.Domain.csproj" />
     <Project Path="../Domain/Marketplace.ValueObjects/Marketplace.ValueObjects.csproj" />
@@ -6,7 +10,7 @@
   <Folder Name="/DomainApp/">
     <Project Path="../DomainApp/DomainApp.csproj" Id="c169a771-aef0-41ec-83b3-fc0392b852dd" />
   </Folder>
-  <Folder Name="/Infractructure/">
+  <Folder Name="/Infrastructure/">
     <Project Path="../Infrastructure/ArtMarketplace.Infrastructure.EntityFramework/ArtMarketplace.Infrastructure.EntityFramework.csproj" Id="99e6093d-c1f4-4919-b901-f04932a719db" />
   </Folder>
   <Folder Name="/Presentation/">
