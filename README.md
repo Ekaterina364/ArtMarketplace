@@ -1,1 +1,1 @@
-# DigitalService
+[![.NET Tests](https://github.com/Ekaterina364/ArtMarketplace/actions/workflows/dotnet-tests.yml/badge.svg?branch=dev)](https://github.com/Ekaterina364/ArtMarketplace/actions/workflows/dotnet-tests.yml)
